@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 40 20% 98%;
+    --foreground: 150 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 30% 15%;
+
+    --primary: 150 45% 35%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 150 60% 55%;
+
+    --secondary: 45 60% 65%;
+    --secondary-foreground: 150 30% 15%;
+
+    --muted: 40 15% 92%;
+    --muted-foreground: 150 15% 45%;
+
+    --accent: 45 70% 55%;
+    --accent-foreground: 150 30% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 20% 88%;
+    --input: 40 20% 88%;
+    --ring: 150 45% 35%;
+
+    --radius: 0.75rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(150 45% 35%), hsl(150 60% 55%));
+    --gradient-secondary: linear-gradient(135deg, hsl(45 60% 65%), hsl(45 70% 85%));
+    --gradient-hero: linear-gradient(180deg, hsl(40 20% 98%), hsl(150 45% 95%));
+    
+    --shadow-elegant: 0 10px 30px -10px hsl(150 45% 35% / 0.2);
+    --shadow-glow: 0 0 40px hsl(150 60% 55% / 0.3);
+    
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 150 25% 8%;
+    --foreground: 40 20% 95%;
+
+    --card: 150 20% 12%;
+    --card-foreground: 40 20% 95%;
+
+    --popover: 150 20% 12%;
+    --popover-foreground: 40 20% 95%;
+
+    --primary: 150 60% 55%;
+    --primary-foreground: 150 25% 8%;
+    --primary-glow: 150 70% 65%;
+
+    --secondary: 45 55% 50%;
+    --secondary-foreground: 150 25% 8%;
+
+    --muted: 150 15% 18%;
+    --muted-foreground: 40 15% 65%;
+
+    --accent: 45 70% 60%;
+    --accent-foreground: 150 25% 8%;
+
+    --destructive: 0 62.8% 50.6%;
+    --destructive-foreground: 40 20% 95%;
+
+    --border: 150 15% 22%;
+    --input: 150 15% 22%;
+    --ring: 150 60% 55%;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(150 60% 55%), hsl(150 70% 65%));
+    --gradient-secondary: linear-gradient(135deg, hsl(45 55% 50%), hsl(45 65% 70%));
+    --gradient-hero: linear-gradient(180deg, hsl(150 25% 8%), hsl(150 30% 15%));
+    
+    --shadow-elegant: 0 10px 30px -10px hsl(150 60% 55% / 0.3);
+    --shadow-glow: 0 0 40px hsl(150 70% 65% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
